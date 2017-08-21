@@ -6,7 +6,7 @@
 ## Equipe
 
 | Nome | E-mail  |   Github  |  
-|---|:---:|---|--- |
+|---|---|--- |
 |Ateldy Borges Brasil Filho|ateldybfilho@gmail.com|[@ateldyfilho](https://github.com/ateldyfilho)|  
 |Bruno Matias Casas |brunomatiascasas@hotmail.com|[@Matias0422](https://github.com/Matias0422)|  
 |Carlos Enrique Rodrigues Aragon|carlosaragon3@hotmail.com|[@carlosaragon](https://github.com/carlosaragon)|

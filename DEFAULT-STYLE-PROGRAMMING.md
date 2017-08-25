@@ -115,21 +115,23 @@ To guarantee uniqueness, they should be based on the full path in a project's so
 
 Wrong example:
 
-#ifndef BAZ_H_
+```#ifndef BAZ_H_
 #define BAZ_H_
 
 ...
 
 #endif  // BAZ_H_
+```
 
 Right example:
 
-#ifndef FOO_BAR_BAZ_H_
+```#ifndef FOO_BAR_BAZ_H_
 #define FOO_BAR_BAZ_H_
 
 ...
 
 #endif  // FOO_BAR_BAZ_H_
+```
 
 ## 6.0 Comments
 ### 6.1 Comments should be complete sentences 
@@ -141,17 +143,18 @@ Right example:
 ### 6.7 All comments must be written in English
 Wrong Example:
 
-# Loop to iterate in the range of table
+```# Loop to iterate in the range of table
   for (i in range 0,10) {
   ...
   };
 
 #Imprimindo a interação
   std::cout << i ;
+```
 
 Right Example:
 
-  # Loop to iterate in the range of table
+```  # Loop to iterate in the range of table
 
   for (i in range 0,10) {
   ...
@@ -160,4 +163,4 @@ Right Example:
   # Printing the iterator
 
     std::cout << i ;
-
+```

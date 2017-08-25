@@ -20,11 +20,12 @@ For declaration:
 
 #### Wrong
 ```C++
-class gameobject{
+class gameobject {
 
 }
 ```
-```
+
+```C++
 class button {
 
 }
@@ -32,14 +33,65 @@ class button {
 
 #### Right
 ```C++
-class GameObject{
-
-} 
-```
-```C++
-class button {
+class GameObject {
 
 }
 ```
+
+```C++
+class Button {
+
+}
 ```
 
+<a name="head2"></a>
+
+## 2. Indent Style, braces and operators
+
+### 2.1. Indent Style
+
+#### 2.1.1. Use 4 spaces per indentation level.
+
+Wrong Example:
+
+```C++
+if ( foo ) {
+  do_something();
+}
+```
+
+Right Example:
+
+```C++
+if( foo ) {
+    do_something();
+}
+```
+
+### 2.2 Braces
+
+When start a new code block use braces for emulating pure blocks.The opening brace must appear on the same line of the structure who contains it, separated by 2 blank spaces after its end. The closing brace must appear on the line after the block end.
+
+Wrong Example:
+
+```C++
+void example( foo )
+{
+  ...
+}
+```
+
+```C++
+void example( foo ) {...}
+```
+
+Right Example:
+
+```C++
+void example( foo )  {
+  ...
+}
+```
+
+
+### 2.3 Operators

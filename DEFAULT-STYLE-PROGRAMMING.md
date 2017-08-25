@@ -162,7 +162,7 @@ Right Example:
   ...
   };
 
-  # Printing the iterator
+    # Printing the iterator
 
     std::cout << i ;
 ```

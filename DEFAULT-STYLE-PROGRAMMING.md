@@ -42,15 +42,13 @@ class button {
 }
 
 #### Wrong enum
-
 ```
 ```C++
-enum class AudioState {
+enum class udiostate {
 	
 }
 
 #### right enum
-
 ```
 ```C++
 enum class AudioState {

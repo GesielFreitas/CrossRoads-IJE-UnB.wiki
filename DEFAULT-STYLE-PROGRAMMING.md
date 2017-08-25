@@ -105,3 +105,59 @@ void example( foo )  {
 
 
 ### 2.3 Operators
+
+## 5.0 Header Style
+
+### 5.1 The #define Guard
+
+All header files should have #define guards to prevent multiple inclusion. The format of the symbol name should be <PROJECT>_<PATH>_<FILE>_H_.
+To guarantee uniqueness, they should be based on the full path in a project's source tree.
+
+Wrong example:
+
+#ifndef BAZ_H_
+#define BAZ_H_
+
+...
+
+#endif  // BAZ_H_
+
+Right example:
+
+#ifndef FOO_BAR_BAZ_H_
+#define FOO_BAR_BAZ_H_
+
+...
+
+#endif  // FOO_BAR_BAZ_H_
+
+## 6.0 Comments
+### 6.1 Comments should be complete sentences 
+### 6.2 All comments must have a blank line above before begins 
+### 6.3 Comments must have a maximum of 75 characters per line 
+### 6.4 Single line comments must be written with # (space) (comment) 
+### 6.5 All comments must be idented with the code 
+### 6.6 All comments must begin with first letter capitalized 
+### 6.7 All comments must be written in English
+Wrong Example:
+
+# Loop to iterate in the range of table
+  for (i in range 0,10) {
+  ...
+  };
+
+#Imprimindo a interação
+  std::cout << i ;
+
+Right Example:
+
+  # Loop to iterate in the range of table
+
+  for (i in range 0,10) {
+  ...
+  };
+
+  # Printing the iterator
+
+    std::cout << i ;
+

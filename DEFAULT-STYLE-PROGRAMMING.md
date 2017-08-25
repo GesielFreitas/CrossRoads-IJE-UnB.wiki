@@ -16,7 +16,6 @@ For declaration:
 ### 1.1. UpperCamelCase: this change the first letter should be upper case obligatorily, normally used in the statements:
 * Class name
 * Name Of Enums
-* Name Interfaces
 
 #### Wrong
 ```C++
@@ -34,7 +33,7 @@ class button {
 ```C++
 class GameObject{
 
-} 
+}
 
 ```
 ```C++
@@ -42,18 +41,19 @@ class button {
 
 }
 
-
-#### Wrong
-
-```
-```C++
-const int initial_pos = -600;
-
-#### Right
+#### Wrong enum
 
 ```
 ```C++
-const int INITIAL_POS = -600;
+enum class AudioState {
+	
+}
 
+#### right enum
 
+```
+```C++
+enum class AudioState {
+
+}
 

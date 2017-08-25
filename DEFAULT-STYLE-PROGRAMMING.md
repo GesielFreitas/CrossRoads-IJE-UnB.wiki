@@ -143,7 +143,8 @@ Right example:
 ### 6.7 All comments must be written in English
 Wrong Example:
 
-```# Loop to iterate in the range of table
+```
+# Loop to iterate in the range of table
   for (i in range 0,10) {
   ...
   };
@@ -154,7 +155,8 @@ Wrong Example:
 
 Right Example:
 
-```  # Loop to iterate in the range of table
+```  
+  # Loop to iterate in the range of table
 
   for (i in range 0,10) {
   ...

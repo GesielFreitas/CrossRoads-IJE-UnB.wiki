@@ -35,12 +35,25 @@ class button {
 class GameObject{
 
 } 
+
 ```
 ```C++
 class button {
 
 }
+
+
+#### Wrong
+
 ```
 ```C++
+const int initial_pos = -600;
+
+#### Right
+
+```
+```C++
+const int INITIAL_POS = -600;
+
 
 

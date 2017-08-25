@@ -16,15 +16,13 @@ For declaration:
 ### 1.1. UpperCamelCase: this change the first letter should be upper case obligatorily, normally used in the statements:
 * Class name
 * Name Of Enums
-* Name Interfaces
 
 #### Wrong
 ```C++
-class gameobject {
+class gameobject{
 
 }
 ```
-
 ```C++
 class button {
 
@@ -33,18 +31,30 @@ class button {
 
 #### Right
 ```C++
-class GameObject {
+class GameObject{
+
+}
+
+```
+```C++
+class button {
 
 }
 ```
+#### Wrong enum
 
 ```C++
-class Button {
+enum class udiostate {
 
 }
 ```
+#### right enum
 
-<a name="head2"></a>
+```C++
+enum class AudioState {
+
+}
+```
 
 ## 2. Indent Style, braces and operators
 
@@ -64,7 +74,7 @@ Right Example:
 
 ```C++
 if( foo ) {
-    do_something();
+    do_
 }
 ```
 

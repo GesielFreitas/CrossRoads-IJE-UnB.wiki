@@ -24,7 +24,7 @@ class gameobject{
 
 }
 ```
-```
+```C++
 class button {
 
 }
@@ -41,5 +41,6 @@ class button {
 
 }
 ```
-```
+```C++
+
 

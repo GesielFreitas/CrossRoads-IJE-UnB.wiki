@@ -7,3 +7,39 @@
 7. [Exceptions](#head7)<br />
 8. [Good habits](#head8)<br />
 9. [Blank Lines](#head9)<br />
+
+<a name="head1"></a>
+## 1. Class, Functions and Variables Declarations:
+###### [Summary](#summary1)
+
+For declaration:
+### 1.1. UpperCamelCase: this change the first letter should be upper case obligatorily, normally used in the statements:
+* Class name
+* Name Of Enums
+* Name Interfaces
+
+#### Wrong
+```C++
+class gameobject{
+
+}
+```
+```
+class button {
+
+}
+```
+
+#### Right
+```C++
+class GameObject{
+
+} 
+```
+```C++
+class button {
+
+}
+```
+```
+

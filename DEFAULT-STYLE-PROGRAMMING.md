@@ -133,14 +133,14 @@ Right example:
 #endif  // FOO_BAR_BAZ_H_
 ```
 
-## 6.0 Comments
-### 6.1 Comments should be complete sentences 
-### 6.2 All comments must have a blank line above before begins 
-### 6.3 Comments must have a maximum of 75 characters per line 
-### 6.4 Single line comments must be written with # (space) (comment) 
-### 6.5 All comments must be idented with the code 
-### 6.6 All comments must begin with first letter capitalized 
-### 6.7 All comments must be written in English
+## 7.0 Comments
+### 7.1 Comments should be complete sentences 
+### 7.2 All comments must have a blank line above before begins 
+### 7.3 Comments must have a maximum of 75 characters per line 
+### 7.4 Single line comments must be written with # (space) (comment) 
+### 7.5 All comments must be idented with the code 
+### 7.6 All comments must begin with first letter capitalized 
+### 7.7 All comments must be written in English
 Wrong Example:
 
 ```
@@ -167,9 +167,9 @@ Right Example:
     std::cout << i ;
 ```
 
-## 7. Exceptions
+## 6. Exceptions
 
-### 7.1. Assert liberally to document internal assumptions and invariants
+### 6.1. Assert liberally to document internal assumptions and invariants
 Wrong Example:
 ```
 assert(false);
@@ -179,14 +179,14 @@ Right Example:
 assert( !variable );
 ```
 
-### 7.2. Prefer to use exceptions to report errors
+### 6.2. Prefer to use exceptions to report errors
 Reasons why exceptions is better than errors: 
 * Exceptions can't be silently ignored;
 * Exceptions propagate automatically;
 * Exception handling removes error handling and recovery from the main line of control flow;
 * Exception handling is better than the alternatives for reporting errors from constructors and operators.
 
-### 7.3. Throw by value, catch by reference
+### 6.3. Throw by value, catch by reference
 Wrong Example:
 ```
 catch( MyException& e ) {
@@ -200,7 +200,7 @@ catch( MyException& e ) {
 throw;
 ```
 
-### 7.4. Avoid exception specifications
+### 6.4. Avoid exception specifications
 Wrong Example:
 ```
 class Abc {
@@ -212,4 +212,166 @@ Right Example:
 class MyDerived : public Abc {
     virtual f() throw( X, Y, Z);
 };
+```
+## 7. Good habits
+
+This section aims describe good habits that should be adopted on a daily basis in programmer routine for the purpose of generate code safe, clean and principally easy to maintain.
+
+1. Follow the style sheet;
+1. Prioritize clarity rather than conciseness:
+  1. Prioritize simple resolutions;
+  1. Break the code into smaller pieces;
+  1. Break arithmetic expressions;
+1. Reduce scope
+  1. Protect data and internal functions;
+  1. Avoid using global variables;
+1. Never ignore compiler warnings;
+1. Use secure data structures;
+1. Check all return values;
+  1. Fix errors received
+1. Release the resources(memory, threads, files, locks...) that are no more used;
+1. Initialize all variables in declaration;
+1. Declare the variables as close to their use as possible;
+1. Don't reuse the auxiliary variables name;
+1. Use standard language sentences and resources.
+
+## 8. Blank Lines
+
+### 8.1 Add one blank line between each logical block of code
+
+The code must be separated into logical paragraphs by a blank line, so as to make clear the identification of parts of the code, such as initialization of variables, execution of a particular procedure, etc.
+
+#### Wrong
+```C++
+Matrix4x4 matrix = new Matrix4x4();
+double cosAngle = Math.cos(angle);
+double sinAngle = Math.sin(angle);
+matrix.setElement(1, 1, cosAngle);
+matrix.setElement(1, 2, sinAngle);
+matrix.setElement(2, 1, -sinAngle);
+matrix.setElement(2, 2, cosAngle);
+multiply(matrix);
+```
+
+#### Right
+```C++
+Matrix4x4 matrix = new Matrix4x4();
+
+double cosAngle = Math.cos(angle);
+double sinAngle = Math.sin(angle);
+
+matrix.setElement(1, 1, cosAngle);
+matrix.setElement(1, 2, sinAngle);
+matrix.setElement(2, 1, -sinAngle);
+matrix.setElement(2, 2, cosAngle);
+
+multiply(matrix);
+```
+### 8.2 Add one blank line between functions and other file components
+
+#### Wrong
+
+```C++
+#include <iostream>
+using namespace std;
+
+void first_function() {
+  ...
+}
+void second_function() {
+  ...
+}
+```
+
+#### Right
+
+```C++
+#include <iostream>
+
+using namespace std;
+
+void first_function() {
+  ...
+}
+
+void second_function() {
+  ...
+}
+```
+
+### 8.3 Add one blank line after functions and class declaration and before last key
+
+#### Wrong
+```C++
+bool first_function( int value, int max ) {
+    if( value > max ) {
+        return false;
+    }
+    return true;
+}
+```
+
+```C++
+class Rectangle {
+    int width, height;
+    
+    public:
+      void set_values (int,int);
+      int area (void);
+} rect;
+```
+
+### Right
+
+```C++
+bool first_function( int value, int max ) {
+
+  if( value > max ) {
+      return false;
+  }
+
+  return true;
+
+}
+```
+```C++
+class Rectangle {
+
+    int width, height;
+    
+    public:
+       void set_values (int,int);
+       int area (void);
+
+} rect;
+```
+### 8.4 In decision structures and loop, the statements should begin in next line after structure declaration
+
+#### Wrong
+
+```C++
+if( value > max ) {
+
+    return false;
+}
+```
+
+```C++
+while( value < max ) {
+    cout << value << endl;
+}
+```
+
+### Right
+
+```C++
+if( value > max ) {
+    return false;
+}
+```
+
+```C++
+while( value < max ) {
+   cout << value << endl;
+}
 ```

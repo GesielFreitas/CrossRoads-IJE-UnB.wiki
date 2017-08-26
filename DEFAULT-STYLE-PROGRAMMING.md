@@ -106,6 +106,28 @@ void example( foo )  {
 
 ### 2.3 Operators
 
+All the operators must be separated from the operands by a blank space.
+
+
+Wrong example:
+
+```C++
+
+int foo=4+4;
+
+```
+```C++
+int foo= 4+4;
+```
+
+Right example:
+
+```C++
+
+int foo = 4 + 4;
+```
+
+
 ## 5.0 Header Style
 
 ### 5.1 The #define Guard
@@ -134,12 +156,12 @@ Right example:
 ```
 
 ## 7.0 Comments
-### 7.1 Comments should be complete sentences 
-### 7.2 All comments must have a blank line above before begins 
-### 7.3 Comments must have a maximum of 75 characters per line 
-### 7.4 Single line comments must be written with # (space) (comment) 
-### 7.5 All comments must be idented with the code 
-### 7.6 All comments must begin with first letter capitalized 
+### 7.1 Comments should be complete sentences
+### 7.2 All comments must have a blank line above before begins
+### 7.3 Comments must have a maximum of 75 characters per line
+### 7.4 Single line comments must be written with # (space) (comment)
+### 7.5 All comments must be idented with the code
+### 7.6 All comments must begin with first letter capitalized
 ### 7.7 All comments must be written in English
 Wrong Example:
 
@@ -180,7 +202,7 @@ assert( !variable );
 ```
 
 ### 6.2. Prefer to use exceptions to report errors
-Reasons why exceptions is better than errors: 
+Reasons why exceptions is better than errors:
 * Exceptions can't be silently ignored;
 * Exceptions propagate automatically;
 * Exception handling removes error handling and recovery from the main line of control flow;
@@ -205,7 +227,7 @@ Wrong Example:
 ```
 class Abc {
     virtual f() throw( X, Y, Z);
-}; 
+};
 ```
 Right Example:
 ```
@@ -314,7 +336,7 @@ bool first_function( int value, int max ) {
 ```C++
 class Rectangle {
     int width, height;
-    
+
     public:
       void set_values (int,int);
       int area (void);
@@ -338,7 +360,7 @@ bool first_function( int value, int max ) {
 class Rectangle {
 
     int width, height;
-    
+
     public:
        void set_values (int,int);
        int area (void);

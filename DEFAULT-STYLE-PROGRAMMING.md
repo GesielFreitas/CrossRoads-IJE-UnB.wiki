@@ -166,3 +166,50 @@ Right Example:
 
     std::cout << i ;
 ```
+
+## 7. Exceptions
+
+### 7.1. Assert liberally to document internal assumptions and invariants
+Wrong Example:
+```
+assert(false);
+```
+Right Example:
+```
+assert( !variable );
+```
+
+### 7.2. Prefer to use exceptions to report errors
+Reasons why exceptions is better than errors: 
+* Exceptions can't be silently ignored;
+* Exceptions propagate automatically;
+* Exception handling removes error handling and recovery from the main line of control flow;
+* Exception handling is better than the alternatives for reporting errors from constructors and operators.
+
+### 7.3. Throw by value, catch by reference
+Wrong Example:
+```
+catch( MyException& e ) {
+    e.AppendContext("Passed through here");
+throw e;
+```
+Right Example:
+```
+catch( MyException& e ) {
+    e.AppendContext("Passed through here");
+throw;
+```
+
+### 7.4. Avoid exception specifications
+Wrong Example:
+```
+class Abc {
+    virtual f() throw( X, Y, Z);
+}; 
+```
+Right Example:
+```
+class MyDerived : public Abc {
+    virtual f() throw( X, Y, Z);
+};
+```

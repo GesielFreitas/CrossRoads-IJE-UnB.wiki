@@ -128,9 +128,9 @@ int foo = 4 + 4;
 ```
 
 
-## 5.0 Header Style
+## 4.0 Header Style
 
-### 5.1 The #define Guard
+### 4.1 The #define Guard
 
 All header files should have #define guards to prevent multiple inclusion. The format of the symbol name should be <PROJECT>_<PATH>_<FILE>_H_.
 To guarantee uniqueness, they should be based on the full path in a project's source tree.
@@ -155,14 +155,14 @@ Right example:
 #endif  // FOO_BAR_BAZ_H_
 ```
 
-## 7.0 Comments
-### 7.1 Comments should be complete sentences
-### 7.2 All comments must have a blank line above before begins
-### 7.3 Comments must have a maximum of 75 characters per line
-### 7.4 Single line comments must be written with # (space) (comment)
-### 7.5 All comments must be idented with the code
-### 7.6 All comments must begin with first letter capitalized
-### 7.7 All comments must be written in English
+## 5.0 Comments
+### 5.1 Comments should be complete sentences
+### 5.2 All comments must have a blank line above before begins
+### 5.3 Comments must have a maximum of 75 characters per line
+### 5.4 Single line comments must be written with # (space) (comment)
+### 5.5 All comments must be idented with the code
+### 5.6 All comments must begin with first letter capitalized
+### 5.7 All comments must be written in English
 Wrong Example:
 
 ```

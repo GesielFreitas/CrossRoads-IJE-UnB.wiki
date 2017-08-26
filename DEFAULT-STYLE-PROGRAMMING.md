@@ -358,6 +358,7 @@ if( value > max ) {
 
 ```C++
 while( value < max ) {
+
     cout << value << endl;
 }
 ```

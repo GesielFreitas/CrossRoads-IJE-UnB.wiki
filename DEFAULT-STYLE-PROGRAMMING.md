@@ -613,6 +613,22 @@ m_monster_controler->play_animation("monster_walk", true);
 m_monster_controler->play_animation("monster_damage");
 ```
 
+### 8.12 A line should break after a binary operator
+
+### Wrong
+
+```C++
+compound_key = (registration 
+               + id);
+```
+
+### Right
+
+```C++
+compound_key = (registration +
+               id);
+```
+
 ## Statements
 
 ### If statements should always mark the block with keys. In the case of keywords _else_ and _else if_ you should always start them on the next line after the key is closed.

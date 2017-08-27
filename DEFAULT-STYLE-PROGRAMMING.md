@@ -37,14 +37,14 @@ class GameObject{
 
 ```
 ```C++
-class button {
+class Button {
 
 }
 ```
 #### Wrong enum
 
 ```C++
-enum class udiostate {
+enum class audiostate {
 
 }
 ```
@@ -55,7 +55,60 @@ enum class AudioState {
 
 }
 ```
+### 1.2. Variables and functions names should be lowercase with underscores between words
+* Variables
+* Functions
 
+#### Wrong
+```C++
+void MonsterAI::processPos() {
+    ...
+}
+```
+```C++
+void MonsterAI::Process_pos() {
+    ...
+}
+```
+
+```C++
+    hasDamage = false;
+```
+
+```C++
+    hasdamage = false;
+```
+
+#### Right
+
+```C++
+void MonsterAI::process_pos() {
+    ...
+}
+```
+
+```C++
+    has_damage = false;
+```
+
+### 1.3. Constant names should be uppercase with underscores between words
+
+#### Wrong
+```C++
+const int player_distance = 850;
+```
+```C++
+const int PlayerDistance = 850;
+```
+```C++
+const int Player_distance = 850;
+```
+
+#### Right
+
+```C++
+const int PLAYER_DISTANCE = 850;
+```
 ## 2. Indent Style, braces and operators
 
 ### 2.1. Indent Style
@@ -257,7 +310,7 @@ This section aims describe good habits that should be adopted on a daily basis i
 1. Don't reuse the auxiliary variables name;
 1. Use standard language sentences and resources.
 
-## 8. Blank Lines
+## 8. Blank Lines and withespaces
 
 ### 8.1 Add one blank line between each logical block of code
 
@@ -396,5 +449,68 @@ if( value > max ) {
 ```C++
 while( value < max ) {
    cout << value << endl;
+}
+```
+### 8.5 If the parenthesis content is not empty, a blank space should be added after opening the parenthesis and a blank before closing
+
+#### Wrong
+
+```C++
+if(value > max) {
+    ...
+}
+```
+
+```C++
+while(value < max ) {
+
+}
+```
+
+### Right
+
+```C++
+if( value > max ) {
+    ...
+}
+```
+
+```C++
+while( value < max ) {
+
+}
+```
+### 8.6 The opening of the parenthesis must be immediately after the sentence calling it not having
+
+#### Wrong
+
+```C++
+if ( value > max ) {
+    ...
+}
+```
+
+### Right
+
+```C++
+if( value > max ) {
+    ...
+}
+```
+### 8.7 Whenever a key is opened it must contain a blank space before opening
+
+#### Wrong
+
+```C++
+if ( value > max ){
+    ...
+}
+```
+
+### Right
+
+```C++
+if( value > max ) {
+    ...
 }
 ```

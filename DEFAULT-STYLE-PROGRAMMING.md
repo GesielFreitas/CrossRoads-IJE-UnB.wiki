@@ -7,6 +7,7 @@
 7. [Exceptions](#head7)<br />
 8. [Good habits](#head8)<br />
 9. [Lines and withespaces](#head9)<br />
+10. [Statements](#head10)<br />
 
 <a name="head1"></a>
 ## 1. Class, Functions and Variables Declarations:
@@ -603,4 +604,31 @@ m_monster_controler->play_animation("monster_walk", true);
 
 ```C++
 m_monster_controler->play_animation("monster_damage");
+```
+
+## Statements
+
+### If statements should always mark the block with keys. In the case of keywords _else_ and _else if_ you should always start them on the next line after the key is closed.
+
+### Wrong Exemple
+
+```C++
+if( !has_ground() ) {
+    ...
+} else {
+    ...
+}
+
+```
+
+### Right Exemple
+
+```C++
+if( !has_ground() ) {
+    ...
+}
+else {
+    ...
+}
+
 ```

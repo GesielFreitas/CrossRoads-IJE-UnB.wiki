@@ -211,34 +211,41 @@ Right example:
 
 ## 5.0 Comments
 ### 5.1 Comments should be complete sentences
-### 5.2 All comments must have a blank line above before begins
+### 5.2 All comments must have a blank line before and after
 ### 5.3 Comments must have a maximum of 75 characters per line
-### 5.4 Single line comments must be written with # (space) (comment)
+### 5.4 Single line comments must be written with // (space) (comment)
 ### 5.5 All comments must be idented with the code
 ### 5.6 All comments must begin with first letter capitalized
 ### 5.7 All comments must be written in English
+### 5.8 Block comments should begin */* * followed the comment and closed with * */* in new line.
 Wrong Example:
 
-```
-# Loop to iterate in the range of table
+```C++
+// Loop to iterate in the range of table
   for (i in range 0,10) {
   ...
   };
 
-#Imprimindo a interação
+```
+
+```C++
+//Imprimindo a interação
   std::cout << i ;
+
 ```
 
 Right Example:
 
-```  
-  # Loop to iterate in the range of table
+```C++
+  // Loop to iterate in the range of table
 
   for (i in range 0,10) {
   ...
   };
+```
 
-    # Printing the iterator
+```C++
+    // Printing the iterator
 
     std::cout << i ;
 ```

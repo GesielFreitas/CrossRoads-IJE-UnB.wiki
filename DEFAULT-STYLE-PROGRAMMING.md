@@ -6,7 +6,7 @@
 6. [Comments](#head6)<br />
 7. [Exceptions](#head7)<br />
 8. [Good habits](#head8)<br />
-9. [Blank Lines](#head9)<br />
+9. [Lines and withespaces](#head9)<br />
 
 <a name="head1"></a>
 ## 1. Class, Functions and Variables Declarations:
@@ -310,7 +310,7 @@ This section aims describe good habits that should be adopted on a daily basis i
 1. Don't reuse the auxiliary variables name;
 1. Use standard language sentences and resources.
 
-## 8. Blank Lines and withespaces
+## 8. Lines and withespaces
 
 ### 8.1 Add one blank line between each logical block of code
 
@@ -562,5 +562,20 @@ if( value > max ) {
 
 ```C++
 #include <stdio.h>
+```
+
+### 8.10 A line can be a maximum of 80 characters. If it is necessary to break the line it must be indented according to its the origin of its sentence
+
+#### Wrong
+
+```C++
+if( _main_game_object->main_positionX<0 || _main_game_object->main_positionX+_main_game_object->main_width>800 )
+```
+
+### Right
+
+```C++
+if( _main_game_object->main_positionX<0 || 
+    _main_game_object->main_positionX+_main_game_object->main_width>800 )
 ```
 

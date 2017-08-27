@@ -467,6 +467,10 @@ while(value < max ) {
 }
 ```
 
+```C++
+move_monster(  );
+```
+
 ### Right
 
 ```C++
@@ -480,6 +484,11 @@ while( value < max ) {
 
 }
 ```
+
+```C++
+move_monster();
+```
+
 ### 8.6 The opening of the parenthesis must be immediately after the sentence calling it not having
 
 #### Wrong
@@ -514,3 +523,44 @@ if( value > max ) {
     ...
 }
 ```
+
+### 8.8 Whenever a key is opened it must contain a blank space before opening
+
+#### Wrong
+
+```C++
+if ( value > max ){
+    ...
+}
+```
+
+### Right
+
+```C++
+if( value > max ) {
+    ...
+}
+```
+
+### 8.9 Include statements must contain a space between the include and the call library
+
+#### Wrong
+
+```C++
+#include"monsterAI.hpp"
+```
+
+```C++
+#include<stdio.h>
+```
+
+### Right
+
+```C++
+#include "monsterAI.hpp"
+```
+
+```C++
+#include <stdio.h>
+```
+

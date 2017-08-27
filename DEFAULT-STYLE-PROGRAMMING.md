@@ -217,7 +217,8 @@ Right example:
 ### 5.5 All comments must be idented with the code
 ### 5.6 All comments must begin with first letter capitalized
 ### 5.7 All comments must be written in English
-### 5.8 Block comments should begin */* * followed the comment and closed with * */* in new line.
+### 5.8 Block comments - two or more lines - should begin */* * followed the comment and closed with * */* in new line. The content of the comment should be idented in relation to bookmarks /* */.
+
 Wrong Example:
 
 ```C++
@@ -234,6 +235,25 @@ Wrong Example:
 
 ```
 
+```C++
+// Returns an iterator for this table.  It is the client's responsibility to delete the iterator when it is done with it, and it must not use the iterator once the GargantuanTable object on which the iterator was created has been deleted.
+```
+
+```C++
+// Returns an iterator for this table.  It is the client's
+// responsibility to delete the iterator when it is done with it,
+// and it must not use the iterator once the GargantuanTable object
+// on which the iterator was created has been deleted.
+```
+
+```C++
+/*
+Returns an iterator for this table.  It is the client's
+responsibility to delete the iterator when it is done with it,
+and it must not use the iterator once the GargantuanTable object
+on which the iterator was created has been deleted.
+*/
+```
 Right Example:
 
 ```C++
@@ -248,6 +268,15 @@ Right Example:
     // Printing the iterator
 
     std::cout << i ;
+```
+
+```C++
+/*
+    Returns an iterator for this table.  It is the client's
+    responsibility to delete the iterator when it is done with it,
+    and it must not use the iterator once the GargantuanTable object
+    on which the iterator was created has been deleted.
+*/
 ```
 
 ## 6. Exceptions

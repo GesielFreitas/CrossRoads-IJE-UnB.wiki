@@ -308,6 +308,7 @@ This section aims describe good habits that should be adopted on a daily basis i
 1. Initialize all variables in declaration;
 1. Declare the variables as close to their use as possible;
 1. Don't reuse the auxiliary variables name;
+1. Don't abbreviate the names of variables, functions, classes, and constants
 1. Use standard language sentences and resources.
 
 ## 8. Lines and withespaces
@@ -451,7 +452,7 @@ while( value < max ) {
    cout << value << endl;
 }
 ```
-### 8.5 If the parenthesis content is not empty, a blank space should be added after opening the parenthesis and a blank before closing
+### 8.5 In if and while statements if the parenthesis content is not empty, a blank space should be added after opening the parenthesis and a blank before closing
 
 #### Wrong
 
@@ -579,3 +580,27 @@ if( _main_game_object->main_positionX<0 ||
     _main_game_object->main_positionX+_main_game_object->main_width>800 )
 ```
 
+### 8.11 Parameters of functions should not contain spaces in relation to parenthesis. If there is more than one parameter, a whitespace should be included after each separating comma
+
+### Wrong
+```C++
+m_monster_controler->play_animation("monster_walk",true);
+```
+
+```C++
+m_monster_controler->play_animation( "monster_walk", true );
+```
+
+```C++
+m_monster_controler->play_animation( "monster_damage" );
+```
+
+### Right
+
+```C++
+m_monster_controler->play_animation("monster_walk", true);
+```
+
+```C++
+m_monster_controler->play_animation("monster_damage");
+```

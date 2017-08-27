@@ -212,7 +212,7 @@ Right example:
 ## 5.0 Comments
 ### 5.1 Comments should be complete sentences
 ### 5.2 All comments must have a blank line before and after
-### 5.3 Comments must have a maximum of 75 characters per line
+### 5.3 Comments must have a maximum of 80 characters per line
 ### 5.4 Single line comments must be written with // (space) (comment)
 ### 5.5 All comments must be idented with the code
 ### 5.6 All comments must begin with first letter capitalized

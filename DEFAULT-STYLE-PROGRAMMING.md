@@ -32,7 +32,7 @@ class button {
 
 #### Right
 ```C++
-class GameObject{
+class GameObject {
 
 }
 
@@ -152,7 +152,7 @@ void example( foo ) {...}
 Right Example:
 
 ```C++
-void example( foo )  {
+void example( foo ) {
   ...
 }
 ```
@@ -303,13 +303,15 @@ Wrong Example:
 ```
 catch( MyException& e ) {
     e.AppendContext("Passed through here");
-throw e;
+    throw e;
+}
 ```
 Right Example:
 ```
 catch( MyException& e ) {
     e.AppendContext("Passed through here");
-throw;
+    throw;
+}
 ```
 
 ### 6.4. Avoid exception specifications
@@ -322,7 +324,9 @@ class Abc {
 Right Example:
 ```
 class MyDerived : public Abc {
+
     virtual f() throw( X, Y, Z);
+
 };
 ```
 ## 7. Good habits

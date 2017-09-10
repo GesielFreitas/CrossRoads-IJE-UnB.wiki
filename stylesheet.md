@@ -610,3 +610,107 @@ Heart(GameObject &main_game_objecte) : Component(main_game_object, id) {}
 Heart(GameObject &main_game_object, std::string id, Player* player, int life) :
       Component(main_game_object, id), m_player(player), m_life(life) {}
 ```
+
+### Header Style
+
+All header files should have #define guards to prevent multiple inclusion. The format of the symbol name should be H. To guarantee uniqueness, they should be based on the full path in a project's source tree.
+
+##### Wrong
+
+```C++
+#define BAZ_H_
+
+...
+
+#endif  // BAZ_H_
+```
+
+##### Right
+
+```C++
+#define FOO_BAR_BAZ_H_
+
+...
+
+#endif  // FOO_BAR_BAZ_H_
+
+```
+
+## Comments
+
+All comments should follow the following practices:
+
+  1. Comments should be complete sentences
+  1. All comments must have a blank line before and after
+  1. Comments must have a maximum of 80 characters per line
+  1. All comments must be idented with the code
+  1. All comments must begin with first letter capitalized
+  1. All comments must be written in English
+  1. Single line comments must be written with // (space) (comment)
+  1. Block comments - two or more lines - shoul    d begin */* * followed the comment and closed with     * */* in new line. The content of the comment sho    uld be idented in relation to bookmarks /* */.
+
+##### Wrong
+
+```C++
+// Loop to iterate in the range of table
+  for (i in range 0,10) {
+    ...
+  };
+```
+
+```C++
+//Imprimindo a interação
+  std::cout << i;
+```
+
+```C++
+// Returns an iterator for this table.  It is the client's responsibility to delete the iterator when it is done with it, and it must not use the iterator once the GargantuanTable object on which the iterator was created has been deleted.
+```
+
+```C++
+// Returns an iterator for this table.  It is the client's
+// responsibility to delete the iterator when it is done with it,
+// and it must not use the iterator once the GargantuanTable object
+// on which the iterator was created has been deleted.
+```
+
+```C++
+/*
+Returns an iterator for this table.  It is the client's
+responsibility to delete the iterator when it is done with it,
+and it must not use the iterator once the GargantuanTable object
+on which the iterator was created has been deleted.
+*/
+```
+
+##### Right
+
+```C++
+  // Loop to iterate in the range of table
+
+  for (i in range 0,10) {
+    ...
+      };
+```
+
+```C++
+  // Printing the iterator
+
+  std::cout << i;
+```
+
+```C++
+/*
+    Returns an iterator for this table.  It is the client's
+    responsibility to delete the iterator when it is done with it,
+    and it must not use the iterator once the GargantuanTable object
+    on which the iterator was created has been deleted.
+*/
+```
+
+### Class Comments
+
+### Method Comments
+
+### Parameters and Returns comments
+

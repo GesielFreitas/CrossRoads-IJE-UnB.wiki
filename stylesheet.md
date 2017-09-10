@@ -107,7 +107,7 @@ has_damage = false;
  const int PLAYER_DISTANCE = 850;
  ```
 
- ## Indentation
+## Indentation
 
 Use 4 spaces per indentation level.
 
@@ -198,7 +198,7 @@ If the content within the frame conditions is not empty, a whitespace should be 
 ##### Wrong
 
 ```C++
-if(value > max) {
+if(life == 3) {
     ...
 }
 ```
@@ -213,7 +213,7 @@ while(value < max ) {
 ##### Right
 
 ```C++
-if( value > max ) {
+if( life == 3 ) {
     ...
 }
 ```
@@ -222,4 +222,130 @@ if( value > max ) {
 while( value < max ) {
 
 }
+```
+
+### Parenthesis
+
+The opening of the parenthesis must be immediately after the sentence calling it not having.
+
+##### Wrong
+
+```C++
+if ( life == 3 ) {
+    ...
+}
+```
+
+##### Right
+
+```C++
+if( life == 3 ) {
+    ...
+}
+```
+
+### Function Parameters
+
+Parameters of functions should not contain spaces in relation to parenthesis. If there is more than one parameter, a whitespace should be included after each separating comma.
+
+##### Wrong
+
+```C++
+m_monster_controler->play_animation("monster_walk",true);
+```
+
+```C++
+m_monster_controler->play_animation( "monster_walk", true );
+```
+
+```C++
+m_monster_controler->play_animation( "monster_damage" );
+```
+
+##### Right
+
+```C++
+m_monster_controler->play_animation("monster_walk", true);
+```
+
+```C++
+m_monster_controler->play_animation("monster_damage");
+```
+
+### Operators
+
+All the operators must be separated from the operands by a whitespace in both sides.
+
+##### Wrong
+
+```C++
+if( life==3 ) {
+    ...
+}
+```
+
+```C++
+move_time= Game::instance.timer->getTicks()+900;
+```
+
+
+##### Right
+
+```C++
+if( life == 3 ) {
+    ...
+}
+```
+
+```C++
+move_time = Game::instance.timer->getTicks() + 900;
+```
+### Pointer Operators
+
+The operator accessing a pointer must be adjacent to the referent variable, containing a whitespace before and not after the operator.
+
+##### Wrong
+
+```C++
+GameObject * ground;
+```
+```C++
+GameObject* ground;
+```
+
+```C++
+Player(GameObject & main_game_object);
+```
+
+##### Right
+
+```C++
+GameObject *ground;
+```
+
+```C++
+Player(GameObject &main_game_object);
+```
+
+### Dynamic cast
+
+Dynamic cast should not have spaces inside the '<' and '>' operators and should contain a whitespace after the cast is closed.
+
+##### Wrong
+
+```C++
+AudioComponent *boss_dash_audio = (dynamic_cast<AudioComponenti*>());
+```
+
+```C++
+AudioComponent *boss_dash_audio = (dynamic_cast< AudioComponenti* > ());
+```
+
+```C++
+AudioComponent *boss_dash_audio = (dynamic_cast<AudioComponenti *> ());
+```
+##### Right
+
+```C++
+AudioComponent *boss_dash_audio = (dynamic_cast<AudioComponenti*> ());
 ```

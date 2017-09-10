@@ -145,7 +145,7 @@ void Game::set_properties(std::string name, std::pair<int, int> window_size) {
 
 ### Braces
 
-When start a new code block use braces for emulating pure blocks.The opening brace must appear on the same line of the structure who contains it, separated by 2 blank spaces after its end. The closing brace must appear on the line after the block end.
+When start a new code block use braces for emulating pure blocks.The opening brace must appear on the same line of the structure who contains it, separated by one whitespace after its end. The closing brace must appear on the line after the block end.
 
 ##### Wrong
 ```C++
@@ -158,6 +158,13 @@ bool Game::start_sdl()
 ```C++
 bool Game::start_sdl() { ... }
 ```
+
+```C++
+bool Game::start_sdl(){
+    ...
+}
+```
+
 ##### Right
 
 ```C++
@@ -224,9 +231,9 @@ while( value < max ) {
 }
 ```
 
-### Parenthesis
+### Parentheses
 
-The opening of the parenthesis must be immediately after the sentence calling it not having.
+The opening of the parentheses must be immediately after the sentence calling it not having.
 
 ##### Wrong
 
@@ -242,6 +249,23 @@ if ( life == 3 ) {
 if( life == 3 ) {
     ...
 }
+```
+
+### Empty Prentheses
+
+Empty parentheses should not have whitespaces inside.
+
+
+##### Wrong
+
+```C++
+move_monster(  );
+```
+
+##### Right
+
+```C++
+move_monster();
 ```
 
 ### Function Parameters
@@ -348,4 +372,241 @@ AudioComponent *boss_dash_audio = (dynamic_cast<AudioComponenti *> ());
 
 ```C++
 AudioComponent *boss_dash_audio = (dynamic_cast<AudioComponenti*> ());
+```
+
+### Include statements
+
+Include statements must contain a space between the include and the call library.
+
+
+##### Wrong
+
+```C++
+#include"monsterAI.hpp"
+```
+
+```C++
+#include<stdio.h>
+```
+
+```C++
+```
+
+##### Right
+
+```C++
+#include "monsterAI.hpp"
+```
+
+```C++
+#include <stdio.h>
+```
+
+## Lines
+
+
+### Logical blocks
+
+The code must be separated into logical paragraphs by a blank line, so as to make clear the identification of parts of the code, such as initialization of variables, execution of a particular procedure, etc.
+
+##### Wrong
+
+```C++
+Matrix4x4 matrix = new Matrix4x4();
+double cosAngle = Math.cos(angle);
+double sinAngle = Math.sin(angle);
+matrix.setElement(1, 1, cosAngle);
+matrix.setElement(1, 2, sinAngle);
+matrix.setElement(2, 1, -sinAngle);
+matrix.setElement(2, 2, cosAngle);
+multiply(matrix);
+```
+
+##### Right
+
+```C++
+Matrix4x4 matrix = new Matrix4x4();
+
+double cosAngle = Math.cos(angle);
+double sinAngle = Math.sin(angle);
+
+matrix.setElement(1, 1, cosAngle);
+matrix.setElement(1, 2, sinAngle);
+matrix.setElement(2, 1, -sinAngle);
+matrix.setElement(2, 2, cosAngle);
+
+multiply(matrix);
+```
+### Functions and Class Declarations
+
+Add one blank line after functions and class declaration and before last key.
+
+##### Wrong
+```C++
+bool Boss::init(){
+  life = 10;
+  timestep = 0;
+  move_time = 0;
+  fireball_time = 0;
+  side = false;
+
+  return true;
+}
+```
+
+```C++
+class Button : public GameObject {
+    public:
+        Button();
+        void update(float timer = 0);
+        Sprite *button_sprite;
+};
+```
+
+##### Right
+
+```C++
+bool Boss::init() {
+
+  life = 10;
+  timestep = 0;
+  move_time = 0;
+  fireball_time = 0;
+  side = false;
+
+  return true;
+
+}
+```
+```C++
+class Button : public GameObject {
+
+    public:
+        Button();
+        void update(float timer = 0);
+        Sprite *button_sprite;
+
+};
+```
+### Decision structures and loops
+
+In decision structures and loop, the statements should begin in next line after structure declaration.
+
+##### Wrong
+
+```C++
+if( life == 3 ) {
+
+    boss_full_putasso_audio->play(0, -1);
+}
+```
+
+```C++
+while( value < max ) {
+
+    cout << value << endl;
+}
+```
+
+##### Right
+
+```C++
+if( life == 3 ) {
+    boss_full_putasso_audio->play(0, -1);
+}
+```
+
+```C++
+while( value < max ) {
+    cout << value << endl;
+}
+```
+### If statements
+
+If statements should always mark the block with keys. In the case of keywords else and else if you should always start them on the next line after the key is closed.
+
+##### Wrong
+
+```C++
+if( !has_ground() ) {
+    ...
+} else {
+    ...
+}
+```
+
+##### Right
+
+```C++
+if( !has_ground() ) {
+    ...
+}
+else {
+    ...
+}
+```
+
+### Character limit
+
+A line can be a maximum of 80 characters. If it is necessary to break the line it must be indented according to its the origin of its sentence.
+##### Wrong
+
+```C++
+if( _main_game_object->main_positionX<0 || _main_game_object->main_positionX+_main_game_object->main_width>800 )
+```
+
+##### Right
+
+```C++
+if( _main_game_object->main_positionX<0 || 
+    _main_game_object->main_positionX+_main_game_object->main_width>800 )
+```
+### Break expressions
+
+A line should break after a binary operator.
+
+##### Wrong
+
+```C++
+compound_key = (registration 
+                + id);
+```
+
+##### Right
+
+```C++
+compound_key = (registration +
+                id);
+```
+
+### List of parameters
+
+The initialization of variances of a class by passing a list of parameters to the constructor must have a blank before and after the colon - if it fits on a single line. If more than one line is required, the list must start on the next line and be indented according to the parameters of the constructor method.
+
+
+##### Wrong
+
+```C++
+Heart(GameObject &main_game_objecte): Component(main_game_object, id) {}
+```
+
+```C++
+Heart(GameObject &main_game_objecte) :
+  Component(main_game_object, id) {}
+```
+
+```C++
+Heart(GameObject &main_game_object, std::string id, Player* player, int life):
+Component(main_game_object, id), m_player(player), m_life(life) {}
+```
+
+##### Right
+
+```C++
+Heart(GameObject &main_game_objecte) : Component(main_game_object, id) {}
+```
+
+```C++
+Heart(GameObject &main_game_object, std::string id, Player* player, int life) :
+      Component(main_game_object, id), m_player(player), m_life(life) {}
 ```

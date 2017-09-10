@@ -1,4 +1,3 @@
-
 # Stylesheet
 
     This document is the style guide of the crossRoads's project, developed for the discipline of digital games and improved for the discipline of programming techniques, both ministered in Universidade de Brasília.[Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) stylesheet was used as the base, and the needed adaptations were presented on this document.
@@ -708,9 +707,112 @@ on which the iterator was created has been deleted.
 */
 ```
 
+## Documentation
+
+The documentation of the code will be done using the Doxygen tool, and the documentation of the tool itself will be used as a basis for structuring the comments of classes, methods and files.
+
 ### Class Comments
 
+All classes should be commented immediately before their declaration, following the following structure:
+
+```C++
+/// Short description about class
+/**
+  \class NameClass
+  Detailed description of the class.
+*/
+```
+
+##### Example
+
+```C++
+/// Clase for control of player commands
+/**
+  \class Button
+  Class for communicating the player's input commands with the application
+*/
+class Button : public GameObject{
+  ...
+};
+```
 ### Method Comments
 
-### Parameters and Returns comments
+The methods should be commented immediately before their implemantation, following the following structure:
 
+```C++
+/**
+  Description of method if necessary
+  \param param_name this param is considerations about the parameter
+  \param param_name_2 description this param
+  \return return this method
+*/
+```
+
+If more than one row is required to describe the function parameters, follow the following structure:
+
+```C++
+/**
+  Description of method if necessary
+  \param param_name
+  \parblock
+      First paragraph of the param description.
+
+      Second paragraph of the param description.
+  \endparblock
+  \param param_name_2 description this param
+  \return return this method
+*/
+```
+**Note:** Limits, valid values and units of measure of each parameter should be described as necessary.
+
+##### Example
+
+```C++
+/**
+  \param id
+  \parblock
+      This value can not be null
+  \endparblock
+  \return Returns the GameObject relative to id
+*/
+GameObject &Scene::get_game_object(const std::string &id);
+```
+
+###  Files comments
+
+All files must contain an initial header following the following structure:
+
+```C++
+/**
+  \file nameFile.ext
+  Description
+*/
+```
+
+##### Example
+
+```C++
+/**
+  \file scene.cpp
+  Scene class implementation
+*/
+```
+
+### Notes, warnings and ToDo
+
+Macros can be placed in comments using the \ note, \ warning, and \ tags when necessary to flag some of these situations.
+
+```C++
+/**
+    \note My note about this code
+    \warning this is a critical section
+    \todo to implement
+*/
+```
+
+In the case of milestones in a specific line of code you can follow the following pattern in the comment:
+
+```C++
+    /// \note My note about this code
+    scene_objects[id] = &obj;
+```

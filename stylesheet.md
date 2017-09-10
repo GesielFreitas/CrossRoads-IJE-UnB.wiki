@@ -1,6 +1,6 @@
 # Stylesheet
 
-    This document is the style guide of the crossRoads's project, developed for the discipline of digital games and improved for the discipline of programming techniques, both ministered in Universidade de Brasília.[Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) stylesheet was used as the base, and the needed adaptations were presented on this document.
+This document is the style guide of the crossRoads's project, developed for the discipline of digital games and improved for the discipline of programming techniques, both ministered in Universidade de Brasília.[Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) stylesheet was used as the base, and the needed adaptations were presented on this document.
 
 
 ## Declarations

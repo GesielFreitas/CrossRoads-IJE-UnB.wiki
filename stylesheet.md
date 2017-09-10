@@ -798,15 +798,16 @@ All files must contain an initial header following the following structure:
 */
 ```
 
-### Notes, warnings and ToDo
+### Notes, warnings, bugs and ToDo
 
-Macros can be placed in comments using the \ note, \ warning, and \ tags when necessary to flag some of these situations.
+Macros can be placed in comments using the \note, \warning \bug, and \tags when necessary to flag some of these situations.
 
 ```C++
 /**
     \note My note about this code
     \warning this is a critical section
     \todo to implement
+    \bug problem in project
 */
 ```
 

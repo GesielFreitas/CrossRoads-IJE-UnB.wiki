@@ -2,17 +2,17 @@
 
 This document is the style guide of the crossRoads's project, developed for the discipline of digital games and improved for the discipline of programming techniques, both ministered in Universidade de Brasília.[Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) stylesheet was used as the base, and the needed adaptations were presented on this document.
 
-[1. Declarations](#declarations)  
-[2. Indentation](#indentation)  
-[3. Scope](#scope)  
-[4. Whitespaces](#whitespaces)  
-[5. Lines](#lines)  
-[6. Exceptions](#exceptions)  
-[7. Comments](#comments)  
-[8. Documentation](#documentation)  
-[9. Good habits](#good-habits)  
+[1. Declarations](#1-declarations)  
+[2. Indentation](#2-indentation)  
+[3. Scope](#3-scope)  
+[4. Whitespaces](#4-whitespaces)  
+[5. Lines](#5-lines)  
+[6. Exceptions](#6-exceptions)  
+[7. Comments](#7-comments)  
+[8. Documentation](#8-documentation)  
+[9. Good habits](#9-good-habits)  
 
-## Declarations
+## 1. Declarations
 
 ### Class Name and Enums
 
@@ -115,7 +115,7 @@ has_damage = false;
  const int PLAYER_DISTANCE = 850;
  ```
 
-## Indentation
+## 2. Indentation
 
 Use 4 spaces per indentation level.
 
@@ -149,7 +149,7 @@ void Game::set_properties(std::string name, std::pair<int, int> window_size) {
 }
 ```
 
-## Scope
+## 3. Scope
 
 ### Braces
 
@@ -204,7 +204,7 @@ if( start_sdl() && create_window() ) {
 }
 ```
 
-## Whitespaces
+## 4. Whitespaces
 
 ### Control Structures
 
@@ -410,7 +410,7 @@ Include statements must contain a space between the include and the call library
 #include <stdio.h>
 ```
 
-## Lines
+## 5. Lines
 
 
 ### Logical blocks
@@ -644,7 +644,7 @@ All header files should have #define guards to prevent multiple inclusion. The f
 
 ```
 
-## Exceptions
+## 6. Exceptions
 
 ### Asserts
 
@@ -692,7 +692,7 @@ catch( MyException& e ) {
     throw;
 }
 ```
-## Comments
+## 7. Comments
 
 All comments should follow the following practices:
 
@@ -764,7 +764,7 @@ on which the iterator was created has been deleted.
 */
 ```
 
-## Documentation
+## 8. Documentation
 
 The documentation of the code will be done using the Doxygen tool, and the documentation of the tool itself will be used as a basis for structuring the comments of classes, methods and files.
 
@@ -875,7 +875,7 @@ In the case of milestones in a specific line of code you can follow the followin
     scene_objects[id] = &obj;
 ```
 
-## Good habits
+## 9. Good habits
 
 This section aims describe good habits that should be adopted on a daily basis in programmer routine for the purpose of generate code safe, clean and principally easy to maintain.
 

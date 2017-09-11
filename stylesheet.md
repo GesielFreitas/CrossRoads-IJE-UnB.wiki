@@ -635,6 +635,54 @@ All header files should have #define guards to prevent multiple inclusion. The f
 
 ```
 
+## Exceptions
+
+### Asserts
+
+Assert liberally to document internal assumptions and invariants.
+
+##### Wrong
+
+```C++
+assert(false);
+```
+
+##### Right
+
+```C++
+assert( !variable );
+```
+
+### Report Errors
+
+Prefer to use exceptions to report errors.
+
+Reasons why exceptions is better than errors:
+
+  * Exceptions can't be silently ignored;
+  * Exceptions propagate automatically;
+  * Exception handling removes error handling and recovery from the main line of control flow;
+  * Exception handling is better than the alternatives for reporting errors from constructors and operators.
+
+### Throw by value, catch by reference
+
+##### Wrong
+
+```C++
+catch( MyException& e ) {
+    e.AppendContext("Passed through here");
+    throw e;
+}
+```
+
+##### Right
+
+```C++
+catch( MyException& e ) {
+    e.AppendContext("Passed through here");
+    throw;
+}
+```
 ## Comments
 
 All comments should follow the following practices:
@@ -817,3 +865,26 @@ In the case of milestones in a specific line of code you can follow the followin
     /// \note My note about this code
     scene_objects[id] = &obj;
 ```
+
+## Good habits
+
+This section aims describe good habits that should be adopted on a daily basis in programmer routine for the purpose of generate code safe, clean and principally easy to maintain.
+
+* Follow the style sheet;
+* Prioritize clarity rather than conciseness:
+* Prioritize simple resolutions;
+* Break the code into smaller pieces;
+* Break arithmetic expressions;
+* Reduce scope
+* Protect data and internal functions;
+* Avoid using global variables;
+* Never ignore compiler warnings;
+* Use secure data structures;
+*  Check all return values;
+* Fix errors received
+* Release the resources(memory, threads, files, locks...) that are no more used;
+* Initialize all variables in declaration;
+* Declare the variables as close to their use as possible;
+* Don't reuse the auxiliary variables name;
+* Don't abbreviate the names of variables, functions, classes, and constants
+* Use standard language sentences and resources.

@@ -2,6 +2,15 @@
 
 This document is the style guide of the crossRoads's project, developed for the discipline of digital games and improved for the discipline of programming techniques, both ministered in Universidade de Brasília.[Google C++ Style Guide](https://google.github.io/styleguide/cppguide.html) stylesheet was used as the base, and the needed adaptations were presented on this document.
 
+[1. Declarations](#declarations)  
+[2. Indentation](#indentation)  
+[3. Scope](#scope)  
+[4. Whitespaces](#whitespaces)  
+[5. Lines](#lines)  
+[6. Exceptions](#exceptions)  
+[7. Comments](#comments)  
+[8. Documentation](#documentation)  
+[9. Good habits](#good-habits)  
 
 ## Declarations
 
@@ -250,7 +259,7 @@ if( life == 3 ) {
 }
 ```
 
-### Empty Prentheses
+### Empty Parentheses
 
 Empty parentheses should not have whitespaces inside.
 

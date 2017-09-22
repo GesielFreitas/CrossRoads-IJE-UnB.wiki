@@ -6,11 +6,12 @@ This document is the style guide of the crossRoads's project, developed for the 
 [2. Indentation](#2-indentation)  
 [3. Scope](#3-scope)  
 [4. Whitespaces](#4-whitespaces)  
-[5. Lines](#5-lines)  
-[6. Exceptions](#6-exceptions)  
-[7. Comments](#7-comments)  
-[8. Documentation](#8-documentation)  
-[9. Good habits](#9-good-habits)  
+[5. Lines](#5-lines)
+[6. Statements](#5-lines)  
+[7. Exceptions](#6-exceptions)  
+[8. Comments](#7-comments)  
+[9. Documentation](#8-documentation)  
+[10. Good habits](#9-good-habits)  
 
 ## 1. Declarations
 
@@ -643,8 +644,41 @@ All header files should have #define guards to prevent multiple inclusion. The f
 #endif  // FOO_BAR_BAZ_H_
 
 ```
+## 6. Statements
 
-## 6. Exceptions
+### If Statements
+
+If statements must follow the standard logical flow and must have else statement even if it does not have logical content. If there is no content a comment should be placed with "Do nothing".
+
+##### Wrong
+
+```C++
+if( m_life > m_player->life_points ) { 
+    _main_game_object->setState(GameObject::State::disabled);
+} 
+```
+
+```C++
+if( m_life > m_player->life_points ) { 
+   
+}
+else {
+    _main_game_object->setState(GameObject::State::disabled);
+}
+```
+
+##### Right
+
+```C++
+if( m_life > m_player->life_points ) { 
+    _main_game_object->setState(GameObject::State::disabled);
+}
+else {
+    // Do Nothing
+}
+```
+
+## 7. Exceptions
 
 ### Asserts
 
@@ -692,7 +726,7 @@ catch( MyException& e ) {
     throw;
 }
 ```
-## 7. Comments
+## 8. Comments
 
 All comments should follow the following practices:
 
@@ -764,7 +798,7 @@ on which the iterator was created has been deleted.
 */
 ```
 
-## 8. Documentation
+## 9. Documentation
 
 The documentation of the code will be done using the Doxygen tool, and the documentation of the tool itself will be used as a basis for structuring the comments of classes, methods and files.
 
@@ -875,7 +909,7 @@ In the case of milestones in a specific line of code you can follow the followin
     scene_objects[id] = &obj;
 ```
 
-## 9. Good habits
+## 10. Good habits
 
 This section aims describe good habits that should be adopted on a daily basis in programmer routine for the purpose of generate code safe, clean and principally easy to maintain.
 

@@ -889,6 +889,22 @@ All files must contain an initial header following the following structure:
 */
 ```
 
+###  Variables comments
+
+All variables must contain an description following the following structure:
+
+```C++
+  /**
+    This is the description of a variable
+  */
+  std::string main_path;
+
+  /**
+    This is the description of a second variable
+  */
+  SDL_Texture *main_texture;
+```
+
 ### Notes, warnings, bugs and ToDo
 
 Macros can be placed in comments using the \note, \warning \bug, and \tags when necessary to flag some of these situations.
